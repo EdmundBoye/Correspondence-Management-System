@@ -12,8 +12,10 @@
 
 body {
   background-color: whitesmoke;
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
+  flex-direction: row;
+
 }
 
 nav {
@@ -23,7 +25,9 @@ nav {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.102);
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease-in-out;
+  z-index: 1000;
 }
 
 nav ul {
@@ -36,7 +40,7 @@ nav a {
   display: block;
   
   padding: 20px;
-  text-decoration: none;
+  transition: all 0.2s ease;
 }
 
 .nav-item {
@@ -48,6 +52,7 @@ nav a {
 nav a:hover {
   background: #eee;
   color: black;
+  border-radius: 6px;
 }
 
 nav a.active {
@@ -99,7 +104,11 @@ table {
   width: 100%;
   border-collapse: collapse;
   margin-top: 1rem;
+  background: whitesmoke;
+  
+  overflow: hidden;
 }
+
 th,
 td {
   border: 1px solid #ccc;
@@ -137,5 +146,10 @@ h2 {
   border: 1px solid #aaa;
   border-radius: 4px;
   margin-bottom: 10px;
+}
+
+#display-flex{
+  display: flex;
+  justify-content: space-between;
 }
 
